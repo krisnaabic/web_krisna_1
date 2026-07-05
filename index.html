@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal Krisna</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Krisna Abi Candra</h1>
+    <p>Mahasiswa Teknik Elektro | Universitas Udayana</p>
+  </header>
+
+  <main>
+    <!-- Tentang Saya -->
+    <section id="intro">
+      <h2>Tentang Saya</h2>
+      <p>Nama saya <strong>I Gede Putu Krisna Abi Candra</strong>, akrab dipanggil <strong>Krisna</strong>.</p>
+      <p>Saya berasal dari <em>Tabanan, Selemadeg, Desa Bajera</em>.</p>
+      <p>Hobi saya <strong>gym</strong> untuk menjaga kesehatan tubuh dan pikiran.</p>
+      <p>Saat ini saya adalah seorang <strong>mahasiswa Teknik Elektro di Universitas Udayana</strong>.</p>
+    </section>
+
+    <!-- Minat Belajar -->
+    <section id="interest">
+      <h2>Minat Belajar</h2>
+      <p>Saya suka belajar <strong>matematika</strong> dan <strong>programming language</strong>.</p>
+      <br>Dalam matematika, seseorang diajak untuk mencari pola, memahami hubungan antar konsep, dan menemukan solusi yang tepat berdasarkan aturan yang jelas dan konsisten. Sementara itu, pemrograman memungkinkan seseorang menerapkan logika tersebut untuk menciptakan sesuatu yang nyata, seperti website, aplikasi, permainan, hingga sistem kecerdasan buatan. Ketika berhasil menyelesaikan sebuah soal matematika atau memperbaiki program yang sebelumnya mengalami kesalahan, muncul perasaan puas dan pencapaian karena berhasil menaklukkan sebuah tantangan.
+      <blockquote>"Belajar adalah investasi terbaik untuk masa depan."</blockquote>
+    </section>
+
+    <!-- Lingkaran -->
+    <section id="circle">
+      <h2>Lingkaran dalam Matematika</h2>
+      <article>
+        <h3>Definisi</h3>
+        <p>Lingkaran adalah kurva tertutup dengan semua titik berjarak sama dari pusat.</p> <p>Bayangkan suatu hari kamu berada di sebuah lapangan. Kamu menancapkan sebuah patok di tanah, lalu mengikatkan tali sepanjang 2 meter pada patok tersebut. Ujung tali yang satunya kamu pegang sambil berjalan mengelilingi patok dengan posisi tali selalu tegang. Jejak yang terbentuk di tanah adalah lingkaran.
+        <br>Mengapa bisa terbentuk lingkaran?
+        <br>Karena selama kamu berjalan, posisi tanganmu selalu berjarak 2 meter dari patok. Walaupun arahmu berubah-ubah—ke depan, belakang, kanan, maupun kiri jaraknya terhadap patok tidak pernah berubah. Dalam matematika, patok tersebut disebut titik pusat, sedangkan panjang tali disebut jari-jari.</p>
+      </article>
+      <article>
+        <h3>Persamaan Lingkaran</h3>
+        <pre>(x - a)^2 + (y - b)^2 = r^2</pre>
+      </article>
+      <article>
+        <h3>Sifat-Sifat</h3>
+        <ul>
+          <li>Diameter = 2r</li>
+          <li>Keliling = 2πr</li>
+          <li>Luas = πr²</li>
+        </ul>
+      </article>
+      <article>
+        <h3>Galeri Lingkaran</h3>
+        <div class="gallery">
+          <div class="circle-shape"></div>
+          <div class="circle-shape small"></div>
+          <div class="circle-shape large"></div>
+        </div>
+      </article>
+    </section>
+
+    <!-- Programming Language -->
+    <section id="programming">
+      <h2>Programming Language</h2>
+      <article>
+        <h3>Python</h3>
+        <p>Python mudah dipahami, cocok untuk AI, data science, dan web.</p>
+        <pre>
+for i in range(1, 6):
+    print("Halo, Python!", i)
+        </pre>
+      </article>
+      <article>
+        <h3>C++</h3>
+        <p>C++ kuat untuk sistem, robotics, dan embedded.</p>
+        <pre>
+#include &lt;iostream&gt;
+using namespace std;
+int main() {
+    for(int i=1; i<=5; i++) {
+        cout << "Halo, C++! " << i << endl;
+    }
+    return 0;
+}
+        </pre>
+      </article>
+      <article>
+        <h3>Perbandingan</h3>
+        <table>
+          <tr><th>Aspek</th><th>Python</th><th>C++</th></tr>
+          <tr><td>Sintaks</td><td>Sederhana</td><td>Kompleks</td></tr>
+          <tr><td>Kecepatan</td><td>Lambat</td><td>Cepat</td></tr>
+          <tr><td>Bidang</td><td>AI, Web</td><td>Game, Robotics</td></tr>
+        </table>
+      </article>
+    </section>
+
+    <!-- Kontak -->
+    <section id="contact">
+  <h2>Hubungi Saya</h2>
+
+  <p>
+    Email:
+    <a href="mailto:krisnaabi.ka@gmail.com?subject=Halo Krisna&body=Halo, saya ingin menghubungi Anda.">
+      krisnaabi.ka@gmail.com
+    </a>
+  </p>
+
+  <p>
+    WhatsApp:
+    <a href="https://wa.me/6287797807714" target="_blank">
+      Chat via WhatsApp
+    </a>
+  </p>
+</section>
+
+    <!-- Kuis -->
+    <section id="quiz">
+      <h2>Kuis Tentang Krisna</h2>
+      <form id="quizForm">
+        <label>Nama Kamu:</label><br>
+        <input type="text" id="namaTeman" required><br><br>
+
+        <label>Warna favorit Krisna?</label><br>
+        <input type="radio" name="warna" value="Merah"> Merah<br>
+        <input type="radio" name="warna" value="Hitam"> Hitam<br>
+        <input type="radio" name="warna" value="Putih"> Putih<br>
+        <input type="radio" name="warna" value="Biru"> Biru<br><br>
+
+        <label>Asal Krisna?</label><br>
+        <select id="asal">
+          <option>Denpasar</option>
+          <option>Tabanan</option>
+          <option>Badung</option>
+        </select><br><br>
+
+        <label>Hobi Krisna?</label><br>
+        <select id="hobi">
+          <option>Sepak Bola</option>
+          <option>Gym</option>
+          <option>Game</option>
+        </select><br><br>
+
+        <label>Jurusan Krisna?</label><br>
+        <select id="jurusan">
+          <option>Teknik Mesin</option>
+          <option>Teknik Elektro</option>
+          <option>Teknik Informatika</option>
+        </select><br><br>
+
+        <button type="submit">Kirim Jawaban</button>
+      </form>
+      <div id="result"></div>
+    </section>
+
+    <!-- Quotes -->
+    <section id="quotes">
+      <h2>Quotes Favorit</h2>
+      <blockquote>"Matematika adalah seni berpikir logis."</blockquote>
+      <blockquote>"Programming adalah seni memberi instruksi pada mesin."</blockquote>
+      <blockquote>"Lingkaran melambangkan keseimbangan hidup."</blockquote>
+    </section>
+  </main>
+
+  <footer>
+    <p>Ditulis oleh Krisna © 2026</p>
+  </footer>
+
+  <script>
+    document.getElementById("quizForm").addEventListener("submit", function(event){
+      event.preventDefault();
+      const nama = document.getElementById("namaTeman").value;
+      const warna = document.querySelector('input[name="warna"]:checked');
+      const asal = document.getElementById("asal").value;
+      const hobi = document.getElementById("hobi").value;
+      const jurusan = document.getElementById("jurusan").value;
+      let hasil = `<p>Hai <strong>${nama}</strong>!</p>`;
+
+      if(warna){
+        hasil += (warna.value === "Hitam") ? "<p>✅ Warna benar: Hitam</p>" : "<p>❌ Warna salah. Jawaban: Hitam</p>";
+      }
+      hasil += (asal === "Tabanan") ? "<p>✅ Asal benar: Tabanan</p>" : "<p>❌ Asal salah. Jawaban: Tabanan</p>";
+      hasil += (hobi === "Gym") ? "<p>✅ Hobi benar: Gym</p>" : "<p>❌ Hobi salah. Jawaban: Gym</p>";
+      hasil += (jurusan === "Teknik Elektro") ? "<p>✅ Jurusan benar: Teknik Elektro</p>" : "<p>❌ Jurusan salah. Jawaban: Teknik Elektro</p>";
+
+      document.getElementById("result").innerHTML = hasil;
+    });
+  </script>
+</body>
+</html>
